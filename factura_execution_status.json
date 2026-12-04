@@ -1,5 +1,5 @@
 {
-  "workflow_commit": "f8295de65c37fa71d6678f99218b5d70ce94b105",
+  "workflow_commit": "3f1a2a166d6977af748a26160ac5dd4fa5b74522",
   "cadence_utc": "every 3 hours at minute 17 plus daily at 19:23",
   "status": "failed",
   "mode": "audit",
@@ -12,7 +12,7 @@
   "failed": 0,
   "counters": {},
   "error": "GET settings/modules HTTP 403: {\"code\":\"CRMPLUS_TRIAL_EXPIRED\",\"details\":{},\"message\":\"CRM plus trial expired\",\"status\":\"error\"}\n",
-  "state_changed_at": "2026-12-03T20:13:21+00:00",
-  "workflow_run_id": "47193515063",
+  "state_changed_at": "2026-12-04T09:40:09+00:00",
+  "workflow_run_id": "47308607858",
   "event": "schedule"
 }
