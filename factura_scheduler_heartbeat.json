@@ -1,6 +1,6 @@
 {
-  "last_daily_trigger_utc": "2026-12-03T20:13:21+00:00",
-  "workflow_run_id": "47193515063",
-  "workflow_commit": "f8295de65c37fa71d6678f99218b5d70ce94b105",
+  "last_daily_trigger_utc": "2026-12-05T01:56:48+00:00",
+  "workflow_run_id": "47464497685",
+  "workflow_commit": "bcd7da7702624c32fc20aba53211d1e699eba0c7",
   "purpose": "Keep the daily manual-equivalent trigger active and auditable."
 }
